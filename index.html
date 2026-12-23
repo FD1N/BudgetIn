@@ -1,0 +1,776 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BudgetIn - Personal Finance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div id="app">
+
+    <!-- LANDING PAGE, LOGIN DAN REGISTER -->
+    <div class="auth-container" id="authPage">
+
+        <header class="landing-header">
+            <div class="landing-logo">BUDGETIN®</div>
+
+            <nav>
+                <a href="#landingHero">HOME</a>
+                <a href="#loginSection">LOGIN</a>
+                <a href="#loginSection">GET STARTED ↗</a>
+            </nav>
+        </header>
+
+        <main class="landing-main">
+
+            <section class="landing-hero" id="landingHero">
+
+                <div class="hero-title">BUDGETIN</div>
+
+                <div class="hero-panel">
+
+                    <div class="hero-description">
+                        <span>01 / PERSONAL FINANCE TRACKER</span>
+
+                        <h2>
+                            TAKE CONTROL.<br>
+                            BUILD YOUR FUTURE.
+                        </h2>
+
+                        <p>
+                            Kelola pemasukan, pantau pengeluaran,
+                            dan rencanakan keuanganmu dalam satu tempat.
+                        </p>
+
+                        <a href="#loginSection" class="hero-button">
+                            MULAI SEKARANG ↗
+                        </a>
+                    </div>
+
+                    <div class="hero-phone">
+
+                        <div class="phone-top">
+                            <span>9:41</span>
+                            <span>● ● ●</span>
+                        </div>
+
+                        <div class="phone-content">
+                            <span class="phone-label">
+                                YOUR FINANCIAL OVERVIEW
+                            </span>
+
+                            <h3>Manage<br>your money.</h3>
+
+                            <div class="phone-balance">
+                                <span>TOTAL BALANCE</span>
+                                <strong>Rp 8.500.000</strong>
+                                <small>YOUR MONEY, YOUR CONTROL.</small>
+                            </div>
+
+                            <div class="phone-stats">
+                                <div>
+                                    <span>INCOME</span>
+                                    <strong>+ Rp5.000K</strong>
+                                </div>
+
+                                <div>
+                                    <span>EXPENSE</span>
+                                    <strong>- Rp2.500K</strong>
+                                </div>
+                            </div>
+
+                            <div class="phone-chart">
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+
+                            <span class="phone-footer">
+                                BUDGETIN / FINANCIAL CONTROL
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="hero-side-text">
+                        TRACK YOUR MONEY / PLAN YOUR FUTURE / GROW BETTER
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- LOGIN DAN REGISTER -->
+            <section class="landing-login" id="loginSection">
+
+                <div class="login-intro">
+                    <span>02 / YOUR FINANCIAL SPACE</span>
+
+                    <h2>
+                        MAKE EVERY<br>
+                        RUPIAH COUNT.
+                    </h2>
+
+                    <p>
+                        Satu langkah kecil untuk mengelola keuangan
+                        dengan lebih terarah.
+                    </p>
+                </div>
+
+                <div class="auth-card">
+
+                    <h1>BudgetIn.</h1>
+
+                    <p class="auth-subtitle">
+                        Kelola keuanganmu dengan lebih mudah.
+                    </p>
+
+                    <h2>Selamat Datang</h2>
+                    <p>Silakan masuk ke akunmu.</p>
+
+                    <form id="loginForm">
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email"
+                                placeholder="Masukkan email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password"
+                                placeholder="Masukkan password" required>
+                        </div>
+
+                        <button type="submit">Masuk</button>
+
+                    </form>
+
+                    <p class="auth-footer" id="registerLink">
+                        Belum punya akun?
+                        <a href="#" id="showRegister">Daftar</a>
+                    </p>
+
+                    <form id="registerForm" style="display: none;">
+
+                        <div class="form-group">
+                            <label for="registerName">Nama Lengkap</label>
+                            <input type="text" id="registerName"
+                                placeholder="Masukkan nama" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="registerEmail">Email</label>
+                            <input type="email" id="registerEmail"
+                                placeholder="Masukkan email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="registerPassword">Password</label>
+                            <input type="password" id="registerPassword"
+                                placeholder="Minimal 8 karakter"
+                                minlength="8" required>
+                        </div>
+
+                        <button type="submit">Buat Akun</button>
+
+                        <p class="auth-footer">
+                            Sudah punya akun?
+                            <a href="#" id="showLogin">Masuk</a>
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer class="landing-footer">
+            <span>BUDGETIN®</span>
+            <span>PERSONAL FINANCE TRACKER</span>
+            <span>TAKE CONTROL OF YOUR MONEY.</span>
+        </footer>
+
+    </div>
+
+    <!-- HALAMAN DASHBOARD -->
+    <div id="dashboardPage" style="display: none;">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="mainSidebar">
+
+            <div class="dashboard-hero-brand">BudgetIn</div>
+
+            <button id="sidebarToggle"
+                class="sidebar-toggle"
+                type="button"
+                aria-label="Sembunyikan sidebar"
+                title="Sembunyikan sidebar">
+                ☰
+            </button>
+
+            <nav>
+                <a href="#" class="active" data-page="dashboard">Beranda</a>
+                <a href="#" data-page="transactions">Transaksi</a>
+                <a href="#" data-page="budget">Anggaran</a>
+                <a href="#" data-page="recommendations">Rekomendasi</a>
+                <a href="#" data-page="settings">Pengaturan</a>
+            </nav>
+
+        </aside>
+
+        <button id="sidebarShow"
+            type="button"
+            aria-label="Tampilkan sidebar"
+            title="Tampilkan sidebar">
+            ☰
+        </button>
+
+        <!-- DASHBOARD BERANDA -->
+        <main class="dashboard-content" id="dashboardView">
+
+            <header class="dashboard-header">
+                <div>
+                    <h1>Beranda</h1>
+                    <p>Ringkasan kondisi keuanganmu.</p>
+
+                    <!-- FILTER BULAN DAN TAHUN -->
+                    <div class="dashboard-period-filter">
+
+                        <div class="form-group">
+                            <select id="dashboardMonth">
+                                <option value="1">Januari</option>
+                                <option value="2">Februari</option>
+                                <option value="3">Maret</option>
+                                <option value="4">April</option>
+                                <option value="5">Mei</option>
+                                <option value="6">Juni</option>
+                                <option value="7">Juli</option>
+                                <option value="8">Agustus</option>
+                                <option value="9">September</option>
+                                <option value="10">Oktober</option>
+                                <option value="11">November</option>
+                                <option value="12">Desember</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <input
+                                type="number"
+                                id="dashboardYear"
+                                min="2000"
+                                max="2100"
+                                placeholder="Tahun"
+                                required
+                            >
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="user-info">
+                    <span id="userName">Pengguna</span>
+                </div>
+            </header>
+
+            <!-- RINGKASAN KEUANGAN -->
+            <section class="summary-grid">
+
+                <div class="summary-card">
+                    <p>Saldo saat ini</p>
+                    <h2 id="totalBalance">Rp0</h2>
+                </div>
+
+                <div class="summary-card">
+                    <div class="summary-card-heading">
+                        <p>Pemasukan</p>
+                        <div class="summary-icon income-icon">
+                            <i class="fa-solid fa-arrow-trend-up"></i>
+                        </div>
+                    </div>
+                    <h2 id="totalIncome">Rp0</h2>
+                </div>
+
+                <div class="summary-card">
+                    <div class="summary-card-heading">
+                        <p>Pengeluaran</p>
+                        <div class="summary-icon expense-icon">
+                            <i class="fa-solid fa-arrow-trend-down"></i>
+                        </div>
+                    </div>
+                    <h2 id="totalExpense">Rp0</h2>
+                </div>
+
+            </section>
+
+            <!-- TRANSAKSI TERBARU -->
+            <section class="dashboard-section">
+                <div class="section-header">
+                    <h2>Riwayat Transaksi</h2>
+                    <a href="#" data-page="transactions">Lihat Semua</a>
+                </div>
+
+                <div id="recentTransactions">
+                    <p>Belum ada transaksi.</p>
+                </div>
+            </section>
+
+            <!-- GRAFIK SALDO -->
+            <section class="dashboard-section">
+                <div class="section-header">
+                    <h2>Grafik Perkembangan Saldo</h2>
+                </div>
+
+                <div style="position: relative; height: 300px; width: 100%;">
+                    <canvas id="balanceChart"></canvas>
+                </div>
+            </section>
+
+            <!-- FORM TAMBAH TRANSAKSI -->
+            <section class="dashboard-section">
+                <h2>Tambah Transaksi</h2>
+
+                <form id="transactionForm">
+
+                    <div class="form-group">
+                        <label for="transactionType">Jenis Transaksi</label>
+                        <select id="transactionType" required>
+                            <option value="" selected disabled>
+                                -- Pilih jenis transaksi --
+                            </option>
+                            <option value="income">Pemasukan</option>
+                            <option value="expense">Pengeluaran</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="transactionCategory">Kategori</label>
+                        <select id="transactionCategory" required disabled>
+                            <option value="">Pilih kategori</option>
+                        </select>
+
+                        <input type="text"
+                            id="customTransactionCategory"
+                            placeholder="Tulis kategori sendiri"
+                            maxlength="100"
+                            autocomplete="off"
+                            style="display: none; margin-top: 10px;">
+
+                        <small>
+                            Pilih kategori yang tersedia atau gunakan Lainnya.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="transactionAmount">Nominal (Rp)</label>
+                        <input type="number"
+                            id="transactionAmount"
+                            min="1"
+                            placeholder="Contoh: 500000"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="transactionDescription">Keterangan</label>
+                        <input type="text"
+                            id="transactionDescription"
+                            placeholder="Contoh: Gaji bulanan">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="transactionDate">Tanggal</label>
+                        <input type="date"
+                            id="transactionDate"
+                            required>
+                    </div>
+
+                    <button type="submit">Simpan Transaksi</button>
+                </form>
+            </section>
+
+        </main>
+
+        <!-- HALAMAN RIWAYAT TRANSAKSI -->
+        <main class="dashboard-content" id="transactionsView" style="display: none;">
+
+            <header class="dashboard-header">
+                <div>
+                    <h1>Riwayat Transaksi</h1>
+                    <p>Lihat seluruh catatan pemasukan dan pengeluaranmu.</p>
+                </div>
+
+                <div class="user-info">
+                    <span id="transactionsUserName">Pengguna</span>
+                </div>
+            </header>
+
+            <section class="dashboard-section">
+                <div class="section-header">
+                    <h2>Semua Transaksi</h2>
+                </div>
+
+                <div id="allTransactions">
+                    <p class="empty-state">Memuat riwayat transaksi...</p>
+                </div>
+
+                <button type="button"
+                    id="closeTransactionsButton"
+                    class="settings-theme-button"
+                    style="margin-top: 20px;">
+                    ← Tutup Riwayat
+                </button>
+            </section>
+
+        </main>
+
+        <!-- HALAMAN ANGGARAN -->
+        <main class="dashboard-content" id="budgetView" style="display: none;">
+
+            <header class="dashboard-header">
+                <div>
+                    <h1>Anggaran</h1>
+                    <p>Rencanakan dan pantau batas pengeluaranmu.</p>
+                </div>
+
+                <div class="user-info">
+                    <span id="budgetUserName">BudgetIn</span>
+                </div>
+            </header>
+
+            <section class="dashboard-section">
+                <div class="section-header">
+                    <h2>Periode Anggaran</h2>
+                </div>
+
+                <div class="budget-filter">
+
+                    <div class="form-group">
+                        <label for="budgetMonth">Bulan</label>
+                        <select id="budgetMonth">
+                            <option value="1">Januari</option>
+                            <option value="2">Februari</option>
+                            <option value="3">Maret</option>
+                            <option value="4">April</option>
+                            <option value="5">Mei</option>
+                            <option value="6">Juni</option>
+                            <option value="7">Juli</option>
+                            <option value="8">Agustus</option>
+                            <option value="9">September</option>
+                            <option value="10">Oktober</option>
+                            <option value="11">November</option>
+                            <option value="12">Desember</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budgetYear">Tahun</label>
+                        <input type="number"
+                            id="budgetYear"
+                            min="2000"
+                            max="2100"
+                            required>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="dashboard-section">
+                <div class="section-header">
+                    <h2>Buat Anggaran Baru</h2>
+                </div>
+
+                <form id="budgetForm">
+
+                    <div class="form-group">
+                        <label for="budgetCategory">Kategori Pengeluaran</label>
+                        <select id="budgetCategory" required>
+                            <option value="">Pilih kategori pengeluaran</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budgetAmount">Batas Anggaran (Rp)</label>
+                        <input type="number"
+                            id="budgetAmount"
+                            min="1"
+                            placeholder="Contoh: 1000000"
+                            required>
+                    </div>
+
+                    <button type="submit">Simpan Anggaran</button>
+
+                </form>
+            </section>
+
+            <section class="dashboard-section">
+                <div class="section-header">
+                    <h2>Daftar Anggaran</h2>
+                </div>
+
+                <div id="budgetList">
+                    <p class="empty-state">
+                        Belum ada anggaran untuk periode ini.
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- HALAMAN REKOMENDASI -->
+        <main class="dashboard-content" id="recommendationsView" style="display: none;">
+
+            <header class="dashboard-header">
+                <div>
+                    <h1>Rekomendasi</h1>
+                    <p>Analisis dan saran untuk membantu mengelola keuanganmu.</p>
+                </div>
+
+                <div class="user-info">
+                    <span id="recommendationUserName">Pengguna</span>
+                </div>
+            </header>
+
+            <!-- PROFIL KEUANGAN -->
+            <section class="dashboard-section">
+
+                <div class="section-header">
+                    <h2>Profil Keuangan</h2>
+                </div>
+
+                <p>
+                    Lengkapi profil keuangan agar BudgetIn dapat memberikan
+                    rekomendasi yang sesuai dengan kondisi keuanganmu.
+                </p>
+
+                <form id="settingsForm">
+
+                    <div class="form-group">
+                        <label for="monthlyIncomeInput">
+                            Pendapatan Bulanan (Rp)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="monthlyIncomeInput"
+                            min="0"
+                            step="1000"
+                            placeholder="Contoh: 5000000"
+                            required
+                        >
+
+                        <small>
+                            Masukkan total pendapatan yang kamu terima setiap bulan.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budgetingMethodSelect">
+                            Metode Alokasi Keuangan
+                        </label>
+
+                        <select id="budgetingMethodSelect" required>
+                            <option value="50/30/20">
+                                50/30/20 — Kebutuhan, Keinginan, Tabungan
+                            </option>
+
+                            <option value="70/20/10">
+                                70/20/10 — Kebutuhan, Keinginan, Tabungan
+                            </option>
+                        </select>
+
+                        <small>
+                            Pilih metode pembagian pendapatan untuk membantu
+                            mengatur keuanganmu.
+                        </small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="settingsProvince">Provinsi</label>
+
+                        <select id="settingsProvince" required>
+                            <option value="">Memuat provinsi...</option>
+                        </select>
+
+                        <small>
+                            Pilih provinsi tempat tinggalmu sebagai acuan
+                            standar biaya hidup pada halaman Rekomendasi.
+                        </small>
+                    </div>
+
+                    <button type="submit" id="saveSettingsButton">
+                        Simpan Profil Keuangan
+                    </button>
+
+                    <p id="settingsMessage"
+                        role="status"
+                        style="margin-top: 12px;">
+                    </p>
+
+                </form>
+
+            </section>
+
+            <!-- RINGKASAN KEUANGAN -->
+            <section class="summary-grid">
+
+                <div class="summary-card">
+                    <p>Total Pengeluaran</p>
+                    <h2 id="recommendationExpense">Rp0</h2>
+                </div>
+
+                <div class="summary-card">
+                    <p>Kategori Terbesar</p>
+                    <h2 id="recommendationTopCategory">-</h2>
+                </div>
+
+                <div class="summary-card">
+                    <p>Total Anggaran</p>
+                    <h2 id="recommendationBudget">Rp0</h2>
+                </div>
+
+            </section>
+
+            <!-- ANALISIS PENGELUARAN -->
+            <section class="dashboard-section">
+
+                <div class="section-header">
+                    <h2>Analisis Pengeluaran</h2>
+                </div>
+
+                <div id="expenseAnalysis">
+                    <p class="empty-state">
+                        Belum ada analisis pengeluaran.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- REKOMENDASI PENGHEMATAN -->
+            <section class="dashboard-section">
+
+                <div class="section-header">
+                    <h2>Rekomendasi Penghematan</h2>
+                </div>
+
+                <div id="savingRecommendations">
+                    <p class="empty-state">
+                        Rekomendasi akan muncul berdasarkan transaksi.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- EVALUASI ANGGARAN -->
+            <section class="dashboard-section">
+
+                <div class="section-header">
+                    <h2>Evaluasi Anggaran</h2>
+                </div>
+
+                <div id="budgetEvaluation">
+                    <p class="empty-state">
+                        Belum ada evaluasi anggaran.
+                    </p>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- HALAMAN PENGATURAN -->
+        <main class="dashboard-content" id="settingsView" style="display: none;">
+
+            <header class="dashboard-header">
+                <div>
+                    <h1>Pengaturan</h1>
+                    <p>Kelola tampilan dan akun BudgetIn milikmu.</p>
+                </div>
+
+                <div class="user-info">
+                    <span id="settingsUserName">Pengguna</span>
+                </div>
+            </header>
+
+            <!-- PENGATURAN TAMPILAN -->
+            <section class="dashboard-section">
+
+                <div class="section-header">
+                    <h2>Tampilan</h2>
+                </div>
+
+                <div class="settings-theme-section">
+
+                    <div class="settings-theme-info">
+                        <h3>Tema Aplikasi</h3>
+                        <p>
+                            Sesuaikan tampilan BudgetIn dengan kenyamananmu.
+                        </p>
+                    </div>
+
+                    <div class="settings-theme-options">
+
+                        <button type="button"
+                            id="themeLightButton"
+                            class="settings-theme-button">
+                            ☀ Light Mode
+                        </button>
+
+                        <button type="button"
+                            id="themeDarkButton"
+                            class="settings-theme-button">
+                            ☾ Dark Mode
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- PENGATURAN AKUN -->
+            <section class="dashboard-section">
+
+                <div class="section-header">
+                    <h2>Akun</h2>
+                </div>
+
+                <div class="settings-logout-section">
+
+                    <div>
+                        <h3>Keluar dari Akun</h3>
+                        <p>
+                            Akhiri sesi login dan kembali ke halaman awal BudgetIn.
+                        </p>
+                    </div>
+
+                    <button type="button"
+                        id="logoutButton"
+                        class="settings-logout-button">
+                        Keluar
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
